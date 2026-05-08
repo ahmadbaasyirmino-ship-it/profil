@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Profil Pribadi Saya</title>
+
+    <style>
+
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body{
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to right, #0f172a, #1e3a8a);
+            color: white;
+            min-height: 100vh;
+            padding: 30px;
+        }
+
+        .container{
+            max-width: 950px;
+            margin: auto;
+            background: rgba(255,255,255,0.1);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            padding: 30px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+        }
+
+        /* HEADER */
+
+        .header{
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .header h1{
+            font-size: 40px;
+            margin-bottom: 10px;
+            color: #ffffff;
+        }
+
+        .header p{
+            color: #dbeafe;
+        }
+
+        /* FOTO */
+
+        .profile-img{
+            display: flex;
+            justify-content: center;
+            margin-bottom: 25px;
+        }
+
+        .profile-img img{
+            width: 220px;
+            height: 220px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 5px solid white;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.4);
+        }
+
+        /* CARD */
+
+        .card{
+            background: rgba(255,255,255,0.12);
+            padding: 20px;
+            border-radius: 15px;
+            margin-bottom: 25px;
+        }
+
+        .card h2{
+            margin-bottom: 15px;
+            color: #93c5fd;
+        }
+
+        /* PARAGRAF */
+
+        .info p{
+            margin-bottom: 10px;
+            font-size: 17px;
+        }
+
+        /* TABLE */
+
+        table{
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+
+        table th{
+            background: #2563eb;
+            padding: 12px;
+        }
+
+        table td{
+            padding: 12px;
+            background: rgba(255,255,255,0.08);
+        }
+
+        table, th, td{
+            border: 1px solid rgba(255,255,255,0.2);
+        }
+
+        /* LIST */
+
+        ul, ol{
+            margin-left: 20px;
+            line-height: 2;
+        }
+
+        /* FORM */
+
+        form{
+            margin-top: 15px;
+        }
+
+        label{
+            display: block;
+            margin-top: 12px;
+            margin-bottom: 5px;
+        }
+
+        input[type="text"],
+        input[type="email"]{
+            width: 100%;
+            padding: 12px;
+            border: none;
+            border-radius: 10px;
+            outline: none;
+            font-size: 15px;
+        }
+
+        .radio-group,
+        .checkbox-group{
+            margin-top: 10px;
+        }
+
+        .radio-group label,
+        .checkbox-group label{
+            display: inline-block;
+            margin-right: 15px;
+        }
+
+        button{
+            margin-top: 20px;
+            background: #2563eb;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 10px;
+            cursor: pointer;
+            font-size: 16px;
+            transition: 0.3s;
+        }
+
+        button:hover{
+            background: #1d4ed8;
+            transform: scale(1.05);
+        }
+
+        /* FOOTER */
+
+        .footer{
+            text-align: center;
+            margin-top: 25px;
+            color: #cbd5e1;
+            font-size: 14px;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- CONTAINER -->
+    <div class="container" id="utama" title="Website Profil Mahasiswa">
+
+        <!-- HEADER -->
+        <div class="header">
+            <h1>Profil Pribadi Saya</h1>
+            <p>Website sederhana menggunakan HTML dan CSS</p>
+        </div>
+
+        <!-- FOTO PROFIL -->
+        <div class="profile-img">
+            <!-- Ganti sesuai nama gambar -->
+            <img src="ganteng.jpeg"
+                 alt="Foto Profil"
+                 width="220"
+                 height="220">
+        </div>
+
+        <!-- INFORMASI -->
+        <div class="card info">
+
+            <h2>Informasi Pribadi</h2>
+
+            <p id="nama">
+                <strong>Nama Lengkap :</strong> Ahmad Ba'asir
+            </p>
+
+            <p class="nim">
+                <strong>NIM :</strong> 246250060
+            </p>
+
+            <p title="Hobi Mahasiswa">
+                <strong>Hobi :</strong> Bermain bola, membaca buku, belajar coding, dan organisasi.
+            </p>
+
+        </div>
+
+        <!-- TABEL -->
+        <div class="card">
+
+            <h2>Biodata</h2>
+
+            <table>
+
+                <tr>
+                    <th>Data</th>
+                    <th>Keterangan</th>
+                </tr>
+
+                <tr>
+                    <td>Nama</td>
+                    <td>Ahmad Ba'asyir</td>
+                </tr>
+
+                <tr>
+                    <td>Tanggal Lahir</td>
+                    <td>06 Juli 2006</td>
+                </tr>
+
+                <tr>
+                    <td>Alamat</td>
+                    <td>wosu,morowali, Sulawesi Tengah</td>
+                </tr>
+
+                <tr>
+                    <td>Email</td>
+                    <td>ahmad@gmail.com</td>
+                </tr>
+
+            </table>
+
+        </div>
+
+        <!-- LIST -->
+        <div class="card">
+
+            <h2>Hobi Favorit</h2>
+
+            <ul class="hobi">
+                <li>Bermain Sepak Bola</li>
+                <li>Belajar Teknologi</li>
+                <li>Membaca Buku</li>
+            </ul>
+
+            <h2 style="margin-top:20px;">Aktivitas Harian</h2>
+
+            <ol>
+                <li>Bangun Pagi</li>
+                <li>Kuliah</li>
+                <li>Belajar HTML & CSS</li>
+                <li>Olahraga</li>
+            </ol>
+
+        </div>
+
+        <!-- FORM -->
+        <div class="card">
+
+            <h2>Formulir Biodata</h2>
+
+            <form>
+
+                <!-- INPUT NAMA -->
+                <label for="namaLengkap">Ahmad Ba'asir</label>
+                <input type="text"
+                       id="namaLengkap"
+                       name="namaLengkap"
+                       placeholder="Masukkan nama lengkap">
+
+                <!-- INPUT EMAIL -->
+                <label for="email">Email</label>
+                <input type="email"
+                       id="email"
+                       name="email"
+                       placeholder="Masukkan email">
+
+                <!-- RADIO BUTTON -->
+                <label>Laki-Laki</label>
+
+                <div class="radio-group">
+
+                    <input type="radio"
+                           id="laki"
+                           name="gender">
+
+                    <label for="laki">Laki-laki</label>
+
+                    <input type="radio"
+                           id="perempuan"
+                           name="gender">
+
+                    <label for="perempuan">Perempuan</label>
+
+                </div>
+
+                <!-- CHECKBOX -->
+                <label>Hobi</label>
+
+                <div class="checkbox-group">
+
+                    <input type="checkbox" id="bola">
+                    <label for="bola">Sepak Bola</label>
+
+                    <input type="checkbox" id="musik">
+                    <label for="musik">Musik</label>
+
+                    <input type="checkbox" id="coding">
+                    <label for="coding">Coding</label>
+
+                </div>
+
+                <!-- BUTTON -->
+                <button type="submit">
+                    Submit
+                </button>
+
+            </form>
+
+        </div>
+
+        <!-- FOOTER -->
+        <div class="footer">
+            © 2026 | Website Profil Mahasiswa
+        </div>
+
+    </div>
+
+</body>
+</html>
